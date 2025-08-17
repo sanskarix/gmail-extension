@@ -1,0 +1,30 @@
+.sarcasm-chip {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-family: "Google Sans", Roboto, Helvetica, Arial, sans-serif;
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: #545677;                     /* closer to your original */
+  background: #fdfdfd;                /* crisp neutral background */
+  border: 1px solid #545677;          /* keep your border */
+  border-radius: 18px;
+  padding: 8px 16px;
+  min-width: 104px;
+  cursor: pointer;
+  user-select: none;
+  text-decoration: none;
+  box-shadow: 0 1px 2px rgba(0,0,0,0.05),
+              0 3px 6px rgba(0,0,0,0.08); /* refined shadow depth */
+  transition: all 0.25s ease;
+  margin-right: 8px;
+  outline: none;
+}
+
+.sarcasm-chip:hover {
+  background: #EAECEA;                /* soft neutral hover tone */
+  border-color: #545677;              /* same border for consistency */
+  color: #545677;                     /* slightly darker text for contrast */
+  box-shadow: 0 4px 10px rgba(0,0,0,0.12); /* elegant hover lift */
+  transform: translateY(-1px);        /* gentle motion */
+}

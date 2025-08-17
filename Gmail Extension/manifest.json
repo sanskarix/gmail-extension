@@ -1,0 +1,14 @@
+{
+  "manifest_version": 3,
+  "name": "Sarcasm.io",
+  "version": "1.0",
+  "description": "Adds sarcastic reply suggestions to Gmail.",
+  "content_scripts": [
+    {
+      "matches": ["https://mail.google.com/*"],
+      "js": ["content.js"],
+      "css": ["sarcasm.css"]
+    }
+  ],
+  "permissions": []
+}
